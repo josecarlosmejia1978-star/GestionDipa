@@ -21,3 +21,5 @@ IMPORTANTE
 
 CONTENIDO
 index.html, styles.css, app.js y assets/escudo-divina-pastora.jpg
+
+AJUSTE VISUAL: el escudo se limita a 40 x 40 px en escritorio y 36 x 36 px en móviles, manteniendo proporción y sin ocupar el fondo.
