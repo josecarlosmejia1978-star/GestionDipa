@@ -1,1 +1,56 @@
+name: Instalar paquete ZIP DiPa
+
+on:
+  push:
+    paths:
+      - 'dipa-package.zip'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  install:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Descomprimir paquete
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          from zipfile import ZipFile
+          import shutil
+          package = Path("dipa-package.zip")
+          if not package.is_file():
+              raise SystemExit("No se encontró dipa-package.zip")
+          root = Path(".").resolve()
+          with ZipFile(package) as archive:
+              for item in archive.infolist():
+                  name = item.filename.replace("\\", "/")
+                  target = (root / name).resolve()
+                  if target != root and root not in target.parents:
+                      raise SystemExit(f"Ruta insegura: {name}")
+                  if name == ".git" or name.startswith(".git/"):
+                      raise SystemExit("No se permite incluir .git")
+                  if name == ".github/workflows/install-zip.yml":
+                      continue
+                  if item.is_dir():
+                      target.mkdir(parents=True, exist_ok=True)
+                  else:
+                      target.parent.mkdir(parents=True, exist_ok=True)
+                      with archive.open(item) as src, target.open("wb") as dst:
+                          shutil.copyfileobj(src, dst)
+          package.unlink()
+          PY
+      - name: Guardar cambios
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Sin cambios"
+          else
+            git commit -m "Actualizar DiPa desde ZIP"
+            git push
+          fi
 
