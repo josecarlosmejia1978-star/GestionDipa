@@ -1,25 +1,24 @@
-GESTIÓN EDUCATIVA DIPA — VERSIÓN 0.6
+GESTIÓN EDUCATIVA DIPA — VERSIÓN 0.7
+MÓDULO DE ASISTENCIA
 
 NOVEDADES
-- Se incorpora el escudo institucional aportado por el usuario en el encabezado de la aplicación.
-- Se conserva la gestión de alumnos, fichas integrales, observaciones de aprendizaje, grupos y traslados con historial.
-- Nuevo módulo Docentes: alta, edición, búsqueda y eliminación protegida cuando hay asignaturas asociadas.
-- Nuevo módulo Asignaturas: alta, edición y eliminación; asignación de docente responsable y uno o varios grupos.
+- Registro de asistencia general del día por grupo.
+- Registro independiente de asistencia por asignatura/clase.
+- Estados: Presente, Ausente, Tarde y Justificada.
+- Consulta y corrección de los últimos registros.
+- Cada registro queda identificado por fecha, grupo, tipo y asignatura (cuando corresponde).
+- Si se vuelve a guardar la misma combinación fecha/grupo/tipo/asignatura, se actualiza el registro existente en lugar de duplicarlo.
+- Se mantienen alumnos, fichas integrales, observaciones, grupos, traslados, docentes, asignaturas y escudo institucional.
 
 INSTALACIÓN
 1. Renombrá este archivo a dipa-package.zip.
-2. Subilo a la raíz del repositorio GestionDipa, reemplazando el paquete anterior.
+2. Subilo a la raíz del repositorio GestionDipa.
 3. Confirmá el commit.
 4. Entrá a Actions > Install ZIP y esperá que termine en verde.
-5. GitHub Pages publicará la actualización. Actualizá el sitio en el navegador.
+5. Actualizá GitHub Pages en el navegador.
 
 IMPORTANTE
-- Los datos se guardan localmente en el navegador y no se sincronizan entre dispositivos.
+- Los datos se guardan localmente en el navegador; no se sincronizan entre dispositivos.
 - No ingresar datos reales de menores ni información sensible.
-- Los módulos de usuarios, permisos, base de datos central, asistencia y calificaciones aún no están implementados.
-- La asignación de docentes y asignaturas es organizativa; no crea cuentas de acceso para docentes.
-
-CONTENIDO
-index.html, styles.css, app.js y assets/escudo-divina-pastora.jpg
-
-AJUSTE VISUAL: el escudo se limita a 40 x 40 px en escritorio y 36 x 36 px en móviles, manteniendo proporción y sin ocupar el fondo.
+- La asistencia por asignatura es independiente de la general; no se suman automáticamente para evitar duplicaciones.
+- Los módulos de calificaciones, boletines, usuarios, permisos y base de datos central siguen pendientes.
