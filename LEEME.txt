@@ -1,44 +1,20 @@
-GESTIÓN EDUCATIVA DIPA — VERSIÓN 1.0
-TRAYECTORIA ACADÉMICA INDIVIDUAL E INFORMES
+GESTION EDUCATIVA DIPA - VERSION 1.1
 
-CORRECCIÓN DE ESCALA
-- Escala numérica de 1 a 10.
-- El campo de calificación muestra el texto de ayuda correcto: "1 a 10".
-- Límite máximo 10 y pasos de 0,5.
-- Validación al guardar rechaza valores fuera del rango 1–10.
+NOVEDADES
+- Nuevo módulo Informes.
+- Informe por grupo y período con cantidad de alumnos activos y evaluaciones registradas.
+- Resumen individual de asistencia general (presentes, ausentes, tardes y justificadas).
+- Resumen separado de asistencia por asignatura, sin mezclarla con la general.
+- Promedios numéricos por asignatura y promedio general del período.
+- Impresión del informe o guardado como PDF desde el navegador.
 
-MEJORAS 1.0
-- Nueva pestaña Trayectoria académica en la ficha individual del alumno.
-- Resumen de asistencia general y por asignatura, separado por estado: presente, ausente, tarde y justificada.
-- Listado de calificaciones del alumno por período, asignatura, evaluación y fecha.
-- Resumen de registros de seguimiento, apoyos, observaciones y cambios de grupo.
-- Impresión o guardado de la trayectoria individual en PDF desde el navegador.
+SE CONSERVAN LOS MODULOS ANTERIORES Y LA ESCALA NUMERICA DE 1 A 10 CON MEDIOS PUNTOS.
 
-MEJORAS 0.9
-- Resumen/boletín por grupo y período.
-- Promedio por asignatura a partir de las calificaciones numéricas cargadas.
-- Promedio general del alumno a partir de los promedios numéricos de sus asignaturas.
-- Las calificaciones conceptuales aparecen como conceptos y no se convierten artificialmente a números.
-- Opción Imprimir / Guardar PDF desde el navegador.
-- Se conservan los módulos y registros de alumnos, fichas integrales, dificultades y apoyos, grupos e historial, docentes, asignaturas, asistencia y evaluaciones.
-
-CÓMO USAR EL BOLETÍN
-1. Abrir Calificaciones.
-2. Seleccionar grupo y período.
-3. Pulsar "Boletín / resumen".
-4. Pulsar "Imprimir / Guardar PDF".
-5. En el diálogo del navegador, elegir imprimir o guardar como PDF.
-
-INSTALACIÓN
-1. Renombrá este archivo a dipa-package.zip.
-2. Subilo a la raíz del repositorio GestionDipa.
-3. Confirmá el commit.
-4. Entrá a Actions > Install ZIP y esperá que termine en verde.
-5. Actualizá GitHub Pages. Si ves la versión anterior, recargá la página.
+INSTALACION
+1. Renombrar este archivo a dipa-package.zip.
+2. Subirlo a la raiz del repositorio GestionDipa.
+3. Esperar que GitHub Actions termine correctamente.
+4. Actualizar la página de GitHub Pages.
 
 IMPORTANTE
-- Los datos permanecen en el almacenamiento local del navegador y no se sincronizan entre dispositivos.
-- No ingresar datos reales de menores ni información sensible.
-- La trayectoria individual reúne únicamente los registros existentes en este navegador; no completa datos faltantes ni reemplaza documentos oficiales.
-- Los promedios son orientativos y se calculan sobre las notas numéricas existentes; aún no contemplan ponderaciones ni reglas institucionales especiales.
-- El cierre de evaluación sigue siendo una protección local básica, no un sistema central de permisos/auditoría.
+Esta versión sigue siendo una demostración con almacenamiento local del navegador. No ingresar datos reales de alumnos. Los promedios son informativos y no aplican ponderaciones institucionales.
