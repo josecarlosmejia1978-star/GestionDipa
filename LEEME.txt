@@ -1,30 +1,36 @@
-GESTIÓN EDUCATIVA DIPA — VERSIÓN 0.8 CORREGIDA
-MÓDULO DE CALIFICACIONES
+GESTIÓN EDUCATIVA DIPA — VERSIÓN 0.9
+CORRECCIÓN DEFINITIVA DE ESCALA + BOLETINES Y PROMEDIOS
 
-CORRECCIÓN IMPORTANTE
-- La escala numérica oficial queda configurada de 1 a 10 (permite medios puntos).
-- Se actualizó tanto el límite del campo como la validación al guardar.
-
-NOVEDADES
-- Registro de evaluaciones por grupo, asignatura y período.
+CORRECCIÓN DE ESCALA
 - Escala numérica de 1 a 10.
-- Escala conceptual configurable.
-- Períodos lectivos configurables desde el módulo.
-- Calificaciones asociadas individualmente al identificador de cada alumno.
-- Consulta del detalle de cada evaluación.
-- Posibilidad de cerrar una evaluación para impedir su edición desde esta pantalla.
-- Al volver a guardar una evaluación abierta con el mismo grupo, materia, período y título, se actualiza en lugar de duplicarse.
-- Se conservan las funciones anteriores: alumnos y fichas, aprendizaje y apoyos, grupos e historial de traslados, docentes, asignaturas, escudo institucional y asistencia general y por materia.
+- El campo de calificación muestra el texto de ayuda correcto: "1 a 10".
+- Límite máximo 10 y pasos de 0,5.
+- Validación al guardar rechaza valores fuera del rango 1–10.
+
+MEJORAS 0.9
+- Resumen/boletín por grupo y período.
+- Promedio por asignatura a partir de las calificaciones numéricas cargadas.
+- Promedio general del alumno a partir de los promedios numéricos de sus asignaturas.
+- Las calificaciones conceptuales aparecen como conceptos y no se convierten artificialmente a números.
+- Opción Imprimir / Guardar PDF desde el navegador.
+- Se conservan los módulos y registros de alumnos, fichas integrales, dificultades y apoyos, grupos e historial, docentes, asignaturas, asistencia y evaluaciones.
+
+CÓMO USAR EL BOLETÍN
+1. Abrir Calificaciones.
+2. Seleccionar grupo y período.
+3. Pulsar "Boletín / resumen".
+4. Pulsar "Imprimir / Guardar PDF".
+5. En el diálogo del navegador, elegir imprimir o guardar como PDF.
 
 INSTALACIÓN
 1. Renombrá este archivo a dipa-package.zip.
 2. Subilo a la raíz del repositorio GestionDipa.
 3. Confirmá el commit.
 4. Entrá a Actions > Install ZIP y esperá que termine en verde.
-5. Actualizá GitHub Pages en el navegador.
+5. Actualizá GitHub Pages. Si ves la versión anterior, recargá la página.
 
 IMPORTANTE
-- Los datos se guardan localmente en el navegador; no se sincronizan entre dispositivos.
+- Los datos permanecen en el almacenamiento local del navegador y no se sincronizan entre dispositivos.
 - No ingresar datos reales de menores ni información sensible.
-- El cierre de evaluación es una protección básica local, todavía no sustituye un sistema de permisos y auditoría central.
-- Los boletines, promedios oficiales, usuarios, permisos y base de datos central requieren etapas posteriores.
+- Los promedios son orientativos y se calculan sobre las notas numéricas existentes; aún no contemplan ponderaciones ni reglas institucionales especiales.
+- El cierre de evaluación sigue siendo una protección local básica, no un sistema central de permisos/auditoría.
