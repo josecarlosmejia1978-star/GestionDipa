@@ -1,11 +1,18 @@
-GESTIÓN EDUCATIVA DIPA — VERSIÓN 0.9
-CORRECCIÓN DEFINITIVA DE ESCALA + BOLETINES Y PROMEDIOS
+GESTIÓN EDUCATIVA DIPA — VERSIÓN 1.0
+TRAYECTORIA ACADÉMICA INDIVIDUAL E INFORMES
 
 CORRECCIÓN DE ESCALA
 - Escala numérica de 1 a 10.
 - El campo de calificación muestra el texto de ayuda correcto: "1 a 10".
 - Límite máximo 10 y pasos de 0,5.
 - Validación al guardar rechaza valores fuera del rango 1–10.
+
+MEJORAS 1.0
+- Nueva pestaña Trayectoria académica en la ficha individual del alumno.
+- Resumen de asistencia general y por asignatura, separado por estado: presente, ausente, tarde y justificada.
+- Listado de calificaciones del alumno por período, asignatura, evaluación y fecha.
+- Resumen de registros de seguimiento, apoyos, observaciones y cambios de grupo.
+- Impresión o guardado de la trayectoria individual en PDF desde el navegador.
 
 MEJORAS 0.9
 - Resumen/boletín por grupo y período.
@@ -32,5 +39,6 @@ INSTALACIÓN
 IMPORTANTE
 - Los datos permanecen en el almacenamiento local del navegador y no se sincronizan entre dispositivos.
 - No ingresar datos reales de menores ni información sensible.
+- La trayectoria individual reúne únicamente los registros existentes en este navegador; no completa datos faltantes ni reemplaza documentos oficiales.
 - Los promedios son orientativos y se calculan sobre las notas numéricas existentes; aún no contemplan ponderaciones ni reglas institucionales especiales.
 - El cierre de evaluación sigue siendo una protección local básica, no un sistema central de permisos/auditoría.
