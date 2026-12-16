@@ -1,17 +1,23 @@
-GESTIÓN EDUCATIVA DIPA — PAQUETE INICIAL 0.3
+GESTIÓN EDUCATIVA DIPA — VERSIÓN 0.6
 
-Esta es una primera demostración visual y funcional.
-Incluye panel de inicio y registro básico de alumnos con almacenamiento local del navegador.
-Los demás módulos son espacios previstos para próximas etapas.
-
-IMPORTANTE: usar solamente datos ficticios. No cargar información real de estudiantes.
-Esta versión NO tiene todavía usuarios, contraseñas, base de datos central, permisos ni copias de seguridad. No usar para gestión institucional real.
+NOVEDADES
+- Se incorpora el escudo institucional aportado por el usuario en el encabezado de la aplicación.
+- Se conserva la gestión de alumnos, fichas integrales, observaciones de aprendizaje, grupos y traslados con historial.
+- Nuevo módulo Docentes: alta, edición, búsqueda y eliminación protegida cuando hay asignaturas asociadas.
+- Nuevo módulo Asignaturas: alta, edición y eliminación; asignación de docente responsable y uno o varios grupos.
 
 INSTALACIÓN
-1. En el repositorio GestionDipa, elegí Add file > Upload files.
-2. Subí este archivo con el nombre exacto dipa-package.zip a la raíz.
+1. Renombrá este archivo a dipa-package.zip.
+2. Subilo a la raíz del repositorio GestionDipa, reemplazando el paquete anterior.
 3. Confirmá el commit.
-4. Abrí Actions > Install ZIP y esperá que termine en verde.
-5. En Code deberían aparecer index.html, styles.css y app.js en la raíz.
+4. Entrá a Actions > Install ZIP y esperá que termine en verde.
+5. GitHub Pages publicará la actualización. Actualizá el sitio en el navegador.
 
-Luego configuraremos GitHub Pages para visualizar la aplicación.
+IMPORTANTE
+- Los datos se guardan localmente en el navegador y no se sincronizan entre dispositivos.
+- No ingresar datos reales de menores ni información sensible.
+- Los módulos de usuarios, permisos, base de datos central, asistencia y calificaciones aún no están implementados.
+- La asignación de docentes y asignaturas es organizativa; no crea cuentas de acceso para docentes.
+
+CONTENIDO
+index.html, styles.css, app.js y assets/escudo-divina-pastora.jpg
